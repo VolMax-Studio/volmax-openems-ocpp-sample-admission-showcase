@@ -39,7 +39,7 @@ After a charge point reconnects and the old session closes, an outbound request 
 
 ## How it was established
 
-Reproduced in a native Gradle 9.9.3 run (Gradle JVM: OpenJDK 25.0.5.1). The JVM of the forked test worker is not separately attested. An independent review of the study concluded **Verified with Limitations (Bounded)**. That review inspected the archived evidence. It did not repeat the execution.
+Reproduced in a native Gradle 9.9.3 run (Gradle JVM: OpenJDK 25.0.5.1). The JVM of the forked test worker is not separately attested. The final round of internal adversarial review, conducted by a separate AI agent within VolMax Studio Lab, concluded **Verified with Limitations (Bounded)**. That review inspected the archived evidence. It did not repeat the execution. This was not an external independent review or peer review.
 
 ## What is not established
 
