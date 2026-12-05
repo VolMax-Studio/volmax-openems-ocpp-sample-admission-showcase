@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1180" viewBox="0 0 1800 1180">
+<rect width="1800" height="1180" fill="#101E2B"/>
+<rect x="64" y="49" width="8" height="29" rx="0" fill="#75E4CA"/>
+<text x="90" y="68.75" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700">VOLMAX STUDIO LAB</text>
+<text x="1180" y="67.01" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400">INDEPENDENT VERIFICATION / OpenEMS OCPP</text>
+<text x="64" y="179.30" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="70" font-weight="700">The Late Sample Trap</text>
+<text x="68" y="248.12" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="400">OpenEMS OCPP server (PR #4151)  •  power derived from consecutive energy meter samples</text>
+<text x="68" y="306.22" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">ARRIVAL ORDER</text>
+<rect x="64" y="322" width="400" height="130" rx="16" fill="#1B2C3B"/>
+<text x="88" y="364.12" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700">A</text>
+<text x="88" y="406.96" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400">0 s  •  10,000 Wh</text>
+<rect x="488" y="322" width="400" height="130" rx="16" fill="#1B2C3B"/>
+<text x="512" y="364.12" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700">B</text>
+<text x="512" y="406.96" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400">60 s  •  10,100 Wh</text>
+<rect x="912" y="322" width="400" height="130" rx="16" fill="#2A2F3A"/>
+<text x="936" y="364.12" fill="#F2C66D" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700">C (late)</text>
+<text x="936" y="406.96" fill="#F2C66D" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400">30 s  •  10,090 Wh</text>
+<rect x="1336" y="322" width="400" height="130" rx="16" fill="#1B2C3B"/>
+<text x="1360" y="364.12" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="700">D</text>
+<text x="1360" y="406.96" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="400">120 s  •  10,200 Wh</text>
+<rect x="64" y="490" width="826" height="230" rx="16" fill="#1B2C3B"/>
+<rect x="910" y="490" width="826" height="230" rx="16" fill="#1B2C3B"/>
+<text x="90" y="527.80" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">VOLMAX-PROPOSED POLICY: KEEP NEWER REFERENCE B</text>
+<text x="90" y="608.98" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="62" font-weight="700">6,000 W</text>
+<text x="90" y="667.38" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400">Analytical reference: (10,200 − 10,100) Wh over 60 s</text>
+<text x="936" y="527.80" fill="#F2C66D" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">OBSERVED: REFERENCE REPLACED BY LATE C</text>
+<text x="936" y="608.98" fill="#F2C66D" font-family="DejaVu Sans, sans-serif" font-size="62" font-weight="700">4,400 W</text>
+<text x="936" y="667.38" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400">Observed in synthetic test; window starts at late sample C</text>
+<text x="68" y="778.17" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">The late sample leaves the immediately reported power unchanged, but replaces the stored reference</text>
+<text x="68" y="814.17" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400">(energy and timestamp), so the next power value is computed over a window starting at the late sample.</text>
+<text x="68" y="866.59" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400">Malformed conflicting-duplicate input (C at 60 s with 10,000 Wh): next value observed at 12,000 W.</text>
+<rect x="64" y="900" width="1672" height="120" rx="16" fill="#1B2C3B"/>
+<text x="90" y="937.38" fill="#75E4CA" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Separately</text>
+<text x="300" y="937.38" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400">After a charge point reconnects and the old session closes, an outbound request</text>
+<text x="300" y="979.38" fill="#F5F3EC" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="400">now reaches the replacement session (synthetic DataTransfer request; no power-limit execution tested).</text>
+<text x="68" y="1065.01" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400">No documented admission policy. Conflicts with a VolMax-proposed policy, not a documented contract or OCPP 1.6 requirement.</text>
+<rect x="64" y="1090" width="1672" height="2" rx="0" fill="#3B5061"/>
+<text x="64" y="1125.01" fill="#BAC7D0" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400">Public summary of a private study (4 Dec 2026)  •  Synthetic inputs  •  Execution not repeated by the final review</text>
+</svg>
